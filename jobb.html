@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Finder Platform</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            background: radial-gradient(circle, #4CAF50 0%, transparent 70%);
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .head {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .head h1 {
+            margin: 0;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            background: #388E3C;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .search-bar input[type="text"] {
+            width: 70%;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        .search-bar button {
+            padding: 10px 15px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 3px;
+            transition: 0.3s;
+        }
+
+        .search-bar button:hover {
+            background-color: #3a8a3d;
+        }
+
+        .filter {
+            margin: 15px 0 25px;
+        }
+
+        .filter label {
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .job-card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+
+        .job-card h3 {
+            margin: 0;
+            color: #333;
+        }
+
+        .job-card p {
+            margin: 5px 0;
+            color: #666;
+        }
+
+        .job-card button {
+            margin-top: 10px;
+            padding: 8px 12px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 3px;
+            transition: 0.3s;
+        }
+
+        .job-card button:hover {
+            background-color: #3a8a3d;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+<div class="head">
+    <h1>Job Finder</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div class="container">
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search jobs, skills...">
+        <button class="search">Search</button>
+    </div>
+
+    <div class="filter">
+        <label for="location">Location:</label>
+        <select id="location">
+            <option>All</option>
+            <option>Cairo</option>
+            <option>Alexandria</option>
+            <option>Giza</option>
+        </select>
+
+        <label for="type" style="margin-left: 20px;">Job Type:</label>
+        <select id="type">
+            <option>All</option>
+            <option>Full-time</option>
+            <option>Part-time</option>
+            <option>Internship</option>
+            <option>Remote</option>
+        </select>
+    </div>
+
+    <div class="job-card">
+        <h3>Full Stack Developer</h3>
+        <p>Location: Cairo</p>
+        <p>Skills: HTML, CSS, JavaScript, Node.js</p>
+        <button class="view-details">View Details</button>
+    </div>
+
+    <div class="job-card">
+        <h3>Front End Developer</h3>
+        <p>Location: Alexandria</p>
+        <p>Skills: HTML, CSS, React</p>
+        <button class="view-details">View Details</button>
+    </div>
+
+    <div class="job-card">
+        <h3>Data Engineer</h3>
+        <p>Location: Giza</p>
+        <p>Skills: Python, SQL, Spark</p>
+        <button class="view-details">View Details</button>
+    </div>
+     <div class="job-card">
+        <h3>Mobile Developer (Flutter)</h3>
+        <p>Location: Beni suef</p>
+        <p>Skills: Mobile, Flutter, Dart</p>
+        <button class="view-details">View Details</button>
+    </div>
+     <div class="job-card">
+        <h3>Backend Developer (Node.js)</h3>
+        <p>Location: Suez</p>
+        <p>Skills: Backend, Node.js, Express, Database</p>
+        <button class="view-details">View Details</button>
+    </div>
+    <div class="job-card">
+        <h3>Android Developer</h3>
+        <p>Location: Al Sharqia</p>
+        <p>Skills: Kotlin, Java, JSON</p>
+        <button class="view-details">View Details</button>
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 Job Finder. All rights reserved.
+</footer>
+</body>
+</html>
